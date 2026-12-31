@@ -64,7 +64,9 @@ Built with React, TypeScript, Vite, Mapbox GL JS and Supabase.
 
 ## License
 
-This repository doesn't have a license yet. You can read the code, but please [ask first](https://github.com/ianlkl11234s/mini-taiwan-info/issues) if you want to reuse it. The data follows each source's own terms.
+The code uses the [MIT License](LICENSE). You are free to use and change it.
+
+**The MIT License does not cover the data.** Each source sets its own terms.
 
 ---
 
