@@ -54,7 +54,7 @@
 
 ## 目錄結構
 
-Top-level（frontend/src/ 細節見 `README.md`）：
+Top-level（frontend/src/ 細節見 `docs/TECHNICAL.md`）：
 
 ```
 mini-taiwan-info/
