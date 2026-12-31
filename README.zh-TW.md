@@ -45,6 +45,12 @@
 - **想看即時地圖**，例如飛機、船舶、列車和天氣，或 368 個鄉鎮市區的資料，請看 [Mini Taiwan Pulse](https://github.com/ianlkl11234s/mini-taiwan-pulse)。
 - **想知道我們怎麼收集即時資料**，請看 [gis-data-collectors](https://github.com/ianlkl11234s/gis-data-collectors)。
 
+## 怎麼做到的
+
+- **一個主題就是一份設定檔。** 所有主題共用同一套版面，由 YAML 檔指定要顯示哪些數字、圖表和地圖顏色，所以新增主題時很少需要改版面程式。見 [`themes`](themes/) 資料夾和[範本](themes/_template.yaml)。
+- **每個主題都是同樣的三層。** 從全台灣，到一個縣市，再到單一項目，例如一座水庫。學會一個主題，就會用全部。
+- **缺口也是設計的一部分。** 版面有專門給缺漏資料的卡片，所以沒有資料時，不會看起來像是零。
+
 ## 在自己的電腦執行
 
 你需要 [Node.js](https://nodejs.org) 22 以上版本、[pnpm](https://pnpm.io)，以及 [Mapbox 金鑰](https://account.mapbox.com/access-tokens/)。網站上的數字來自 Supabase 資料庫，這部分沒有公開。**沒有自己的資料庫，儀表板會是空的。** 如果只是想看看，請用[線上網站](https://mini-tw-info.itsmigu.com/)。

@@ -47,6 +47,12 @@ The data comes from Taiwan's government open data, including the Ministry of the
 - **For live maps** of planes, ships, trains and weather, or data for all 368 townships, see [Mini Taiwan Pulse](https://github.com/ianlkl11234s/mini-taiwan-pulse).
 - **For how we collect live data**, see [gis-data-collectors](https://github.com/ianlkl11234s/gis-data-collectors).
 
+## How it works
+
+- **A topic is a settings file.** Every topic uses the same page layout. A YAML file says which numbers, charts and map colors to show, so a new topic rarely needs new layout code. See the [`themes`](themes/) folder and its [template](themes/_template.yaml).
+- **Every topic has the same three levels.** You go from all of Taiwan, to one county, to one detail such as a reservoir. Once you learn one topic, you can use them all.
+- **Gaps are part of the design.** The layout has a card for missing data, so an empty value never looks like zero.
+
 ## Run it on your computer
 
 You need [Node.js](https://nodejs.org) 22 or later, [pnpm](https://pnpm.io), and a [Mapbox access token](https://account.mapbox.com/access-tokens/). The figures come from a Supabase database that we don't share. **Without your own database, the dashboards will be empty.** If you just want to look around, use the [live site](https://mini-tw-info.itsmigu.com/).
